@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Enum Struct Nullable")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f83c9d23ce7460b82cb915c04c1052abce41799")]
 [assembly: System.Reflection.AssemblyProductAttribute("Enum Struct Nullable")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Enum Struct Nullable")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

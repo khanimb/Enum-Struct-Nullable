@@ -5,6 +5,30 @@
     {
       "AbsoluteMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|c:\\users\\xanim\\desktop\\enum struct nullable\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|c:\\users\\xanim\\desktop\\enum struct nullable\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|solutionrelative:hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|c:\\users\\xanim\\desktop\\enum struct nullable\\notavailableexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|solutionrelative:notavailableexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|c:\\users\\xanim\\desktop\\enum struct nullable\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|solutionrelative:weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|c:\\users\\xanim\\desktop\\enum struct nullable\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|solutionrelative:notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|c:\\users\\xanim\\desktop\\enum struct nullable\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|solutionrelative:room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|c:\\users\\xanim\\desktop\\enum struct nullable\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E45829-94A1-41D8-A5B9-8BD8FC997216}|Enum Struct Nullable.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,11 +38,86 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 7,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Enum Struct Nullable\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "NotFoundException.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Enum Struct Nullable\\NotFoundException.cs",
+              "RelativeToolTip": "NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:56:35.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Weapon.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Enum Struct Nullable\\Weapon.cs",
+              "RelativeDocumentMoniker": "Weapon.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Enum Struct Nullable\\Weapon.cs",
+              "RelativeToolTip": "Weapon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:50:48.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Enum Struct Nullable\\Room.cs",
+              "RelativeDocumentMoniker": "Room.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Enum Struct Nullable\\Room.cs",
+              "RelativeToolTip": "Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:45:29.282Z"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotAvailableException.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Enum Struct Nullable\\NotAvailableException.cs",
+              "RelativeDocumentMoniker": "NotAvailableException.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Enum Struct Nullable\\NotAvailableException.cs",
+              "RelativeToolTip": "NotAvailableException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:56:41.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Enum Struct Nullable\\Hotel.cs",
+              "RelativeDocumentMoniker": "Hotel.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Enum Struct Nullable\\Hotel.cs",
+              "RelativeToolTip": "Hotel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:45:14.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Enum Struct Nullable\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Enum Struct Nullable\\Employee.cs",
+              "RelativeToolTip": "Employee.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:41:24.837Z"
             },
             {
               "$type": "Document",
@@ -28,7 +127,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\Xanim\\Desktop\\Enum Struct Nullable\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-19T16:41:00.77Z",
               "EditorCaption": ""
